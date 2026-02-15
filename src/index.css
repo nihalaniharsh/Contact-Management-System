@@ -1,0 +1,101 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helventica neue';
+}
+
+html,
+body{
+  height: 100%;
+  width: 100%;
+}
+
+
+.header{
+  height: 60px;
+  background-color: #8E0625;
+  display: flex;
+  border: 2px solid;
+  justify-content: center;
+  color: white;
+  align-items: center;
+  font-size: 2rem;
+}
+
+.heading{
+  padding: 10px;
+  font-size: 1.7rem;
+  font-weight: bolder;
+}
+
+.input{
+display: flex;
+justify-content: center;
+align-items: center;
+height: 2rem;
+width: 20rem;
+padding: 15px;
+margin: 5px;
+font-size: medium;
+border: 2px solid;
+}
+
+/* .form{
+  padding-left: 15px;
+  /* display: flex; 
+  margin-left: 31rem;
+  justify-content: center;
+  align-items: center;
+}  */
+
+.label{
+  font-size: larger;
+}
+
+.button{
+ margin-left: 5px;
+  margin-top: 6px;
+  height: 2.4rem;
+  font-size: medium;
+  width: 8rem;
+  color: blueviolet;
+  border: 2px solid green;
+
+}
+
+.contacts{
+display: flex;
+justify-content: space-between;
+border: 2px solid;
+background: #FDEFF2;
+margin-bottom: 2px;
+margin-left: 12px;
+margin-right: 5px;
+
+}
+
+.email{
+  font-size:  medium;
+  margin-right: 8rem;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+
+.number{
+  font-size:  medium;
+  margin-right: 8rem;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.contactList{
+  display: flex;
+  padding: 20px;
+  font-size: larger;
+  font-weight: bold;
+  
+}
