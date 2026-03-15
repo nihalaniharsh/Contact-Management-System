@@ -1,12 +1,80 @@
-# React + Vite
+Contact Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and efficient Contact Management System built with modern web technologies. This application allows users to add, edit, delete, and manage contacts easily through a clean and responsive interface.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Add new contacts
 
-## Expanding the ESLint configuration
+Edit existing contacts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Delete contacts
+
+View all saved contacts
+
+Responsive user interface
+
+Fast development using modern tooling
+
+Tech Stack
+
+Frontend: React.js
+
+Build Tool: Vite
+
+Styling: CSS / Tailwind (if used)
+
+Package Manager: npm
+
+Project Structure
+Contact-Management-System
+│
+├── public
+├── src
+│   ├── components
+│   ├── pages
+│   └── App.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+Installation
+
+Clone the repository
+
+git clone https://github.com/nihalaniharsh/Contact-Management-System.git
+
+Go to the project folder
+
+cd Contact-Management-System
+
+Install dependencies
+
+npm install
+
+Run the development server
+
+npm run dev
+
+The app will run on:
+
+http://localhost:5173
+Future Improvements
+
+Add authentication system
+
+Integrate backend API
+
+Store contacts in database
+
+Search and filter contacts
+
+Add profile pictures
+
+Author
+
+Nihar
+
+GitHub:
+https://github.com/nihalaniharsh
